@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://battle.mbbs.kr/sitemap.xml
+
+#DaumWebMasterTool:4686dda7a5ef75c26c65c7cf626d0cf7c925e3c28fcde240172c13c8d56a2ed3:1kNYC9tT1d+z9+cZN4i42A==
